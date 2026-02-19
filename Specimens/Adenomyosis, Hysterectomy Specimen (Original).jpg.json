@@ -1,0 +1,701 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 3,
+  "dateuploaded": "1182972273",
+  "description": "Cross section through the wall of a hysterectomy specimen of a 30-year-old woman who reported chronic pelvic pain and abnormal uterine bleeding. The endometrial surface is at the top of the image, and the serosa is at the bottom.\n\nI think most cases of adenomyosis can be reliably diagnosed grossly by an experienced prosector examining a fixed specimen. Following formalin fixation, the soft adenomyotic areas stand out more strikingly against the firmer myometrium.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON CORPORATION",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "NIKON D2X",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Ver.1.01",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:06:27 14:09:14",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.077 sec (1/13)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/13",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/8.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "8.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Aperture-priority AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2007:06:27 14:09:14",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2007:06:27 14:09:14",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+4/3 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+4/3",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "2.8",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Center-weighted average",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "50 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "50.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time",
+      "loaded": false,
+      "raw": "22",
+      "tag": "SubSecTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "22",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "22",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "CFAPattern",
+      "loaded": false,
+      "raw": "[Red,Green][Green,Blue]",
+      "tag": "CFAPattern",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Custom Rendered",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "CustomRendered",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Manual",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Zoom Ratio",
+      "loaded": false,
+      "raw": "1",
+      "tag": "DigitalZoomRatio",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "75 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Gain Control",
+      "loaded": false,
+      "raw": "None",
+      "tag": "GainControl",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contrast",
+      "loaded": false,
+      "raw": "Low",
+      "tag": "Contrast",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Saturation",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Saturation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sharpness",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Sharpness",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Distance Range",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "SubjectDistanceRange",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "d8f0c3f0caffaa07b5049f540871d171",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Version ID",
+      "loaded": false,
+      "raw": "2.2.0.0",
+      "tag": "GPSVersionID",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 2,
+  "id": "640264025",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781575,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "34",
+      "id": "72157600519278804",
+      "loaded": false,
+      "photo_id": "640264025",
+      "pro_badge": "standard",
+      "text": "Endometrium proper",
+      "token": null,
+      "w": "208",
+      "x": "125",
+      "y": "18"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "30",
+      "id": "72157600519280318",
+      "loaded": false,
+      "photo_id": "640264025",
+      "pro_badge": "standard",
+      "text": "Serosa",
+      "token": null,
+      "w": "292",
+      "x": "118",
+      "y": "261"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "122",
+      "id": "72157600519281662",
+      "loaded": false,
+      "photo_id": "640264025",
+      "pro_badge": "standard",
+      "text": "Adenomyotic area",
+      "token": null,
+      "w": "146",
+      "x": "315",
+      "y": "47"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "122",
+      "id": "72157600519282866",
+      "loaded": false,
+      "photo_id": "640264025",
+      "pro_badge": "standard",
+      "text": "Adenomyotic area",
+      "token": null,
+      "w": "106",
+      "x": "118",
+      "y": "56"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "117",
+      "id": "72157600539357900",
+      "loaded": false,
+      "photo_id": "640264025",
+      "pro_badge": "standard",
+      "text": "Normal myometrium",
+      "token": null,
+      "w": "83",
+      "x": "226",
+      "y": "144"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "44304620da",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1182972273,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "8b2eaa21e8",
+  "server": "1196",
+  "sizes": {
+    "Large": {
+      "height": 610,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 953,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_430e3a4fa0_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1219,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_e82e4598fb_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 298,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 381,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 476,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2518,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_44304620da_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/o/",
+      "width": 4229
+    },
+    "Small": {
+      "height": 143,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 191,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 238,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 60,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_8b2eaa21e8_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 1829,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_a0281a4a1a_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/3k/",
+      "width": 3072
+    },
+    "X-Large 4K": {
+      "height": 2439,
+      "label": "X-Large 4K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1196/640264025_aa71ae6e94_4k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/640264025/sizes/4k/",
+      "width": 4096
+    }
+  },
+  "tags": [
+    "adenomyosis",
+    "uterus",
+    "hysterectomy",
+    "gross",
+    "pathology",
+    "specimen",
+    "myometrium",
+    "endometrium"
+  ],
+  "taken": "2007-06-27 14:09:14",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Adenomyosis, Hysterectomy Specimen",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/640264025/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 12228
+}

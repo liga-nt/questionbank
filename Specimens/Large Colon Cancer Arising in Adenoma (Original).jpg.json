@@ -1,0 +1,278 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 1,
+  "dateuploaded": "1298815758",
+  "description": "The patient, a middle-aged woman, presented with colon perforation and paracolonic abscess. Diagnosis was made at laparotomy. ",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "Apple",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "iPhone",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/2.8",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "2.8",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 6,
+  "id": "5481559941",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781533,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "681425ccc5",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1298815758,
+  "rotation": 270,
+  "safety_level": "0",
+  "secret": "cb831a84f0",
+  "server": "5172",
+  "sizes": {
+    "Large": {
+      "height": 760,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1188,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_b1299e478f_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1521,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_1c1aff7cab_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 371,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 475,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 594,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2587,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_681425ccc5_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/o/",
+      "width": 1921
+    },
+    "Small": {
+      "height": 178,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 238,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 297,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 74,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_cb831a84f0_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 1921,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5172/5481559941_e8e9a72714_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5481559941/sizes/3k/",
+      "width": 2587
+    }
+  },
+  "tags": [
+    "colon",
+    "pathology",
+    "specimen",
+    "gross"
+  ],
+  "taken": "2011-02-27 08:09:18",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Large Colon Cancer Arising in Adenoma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/5481559941/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 4557
+}

@@ -1,0 +1,282 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1518626009",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "d41d8cd98f00b204e9800998ecf8427e",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 5,
+  "id": "39368221765",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781498,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "03df88c298",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1518626009,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "74d4ce9a7e",
+  "server": "4618",
+  "sizes": {
+    "Large": {
+      "height": 985,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1538,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_ce0c3c98bb_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1799,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_40c3bb1db4_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/k/",
+      "width": 1871
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 481,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 615,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 769,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1799,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_03df88c298_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/o/",
+      "width": 1871
+    },
+    "Small": {
+      "height": 231,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 308,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 385,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 96,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4618/39368221765_74d4ce9a7e_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/39368221765/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "pathology",
+    "specimen",
+    "photomicrograph",
+    "hiv",
+    "aids",
+    "mycobacteriumaviumintracellulare",
+    "maic",
+    "colon",
+    "colorectal"
+  ],
+  "taken": "2018-02-07 12:32:31",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Mycobacterial Infection, Colon biopsy, AIDS patient, AFB stain",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/39368221765/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 2443
+}

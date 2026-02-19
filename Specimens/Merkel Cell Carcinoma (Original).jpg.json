@@ -1,0 +1,660 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 1,
+  "dateuploaded": "1173366063",
+  "description": "This large tumor presented as a protuberant mass on the buttock of a 45-year-old woman. Microscopically it showed sheets of undifferentiated cells with high nuclear/cytoplasmic ratio, a high mitotic rate, a occasional inconspicuous nucleoli. \n\nImmunostains showed strong dot-like and diffuse cytoplasmic positivity for cytokeratins 20, CAM5.2, and AE1-AE3, as well as granular staining for synaptophysin and chromogranin. There were negative reactions for cytokeratin 7, gross cystic disease fluid protein 15, melan-A, S-100 protein, and thyroid transcription factor 1-alpha.\n\nEven though the histologic features and immunostain profile was characteristic of a primary skin tumor, the presentation is atypical. Usually, Merkel cell carcinoma presents on the sun-exposed areas of elderly individuals. Therefore, the pathologist recommended workup for the possibility of another primary site, including lung, female genital tract, salivary gland, and other cutaneous site.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON CORPORATION",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "NIKON D2X",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Ver.1.01",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:03:08 09:26:34",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.05 sec (1/20)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/20",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/7.1",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "7.1",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Aperture-priority AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2007:03:08 09:26:34",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2007:03:08 09:26:34",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+2/3 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+2/3",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "2.8",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Center-weighted average",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "50 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "50.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time",
+      "loaded": false,
+      "raw": "24",
+      "tag": "SubSecTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "24",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "24",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "CFAPattern",
+      "loaded": false,
+      "raw": "[Red,Green][Green,Blue]",
+      "tag": "CFAPattern",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Custom Rendered",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "CustomRendered",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Manual",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Zoom Ratio",
+      "loaded": false,
+      "raw": "1",
+      "tag": "DigitalZoomRatio",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "75 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Gain Control",
+      "loaded": false,
+      "raw": "None",
+      "tag": "GainControl",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contrast",
+      "loaded": false,
+      "raw": "Low",
+      "tag": "Contrast",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Saturation",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Saturation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sharpness",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Sharpness",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Distance Range",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "SubjectDistanceRange",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "17ccb4dbab08a8488730e800a70ede06",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Version ID",
+      "loaded": false,
+      "raw": "2.2.0.0",
+      "tag": "GPSVersionID",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "414633167",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781577,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "59",
+      "id": "72157594577146943",
+      "loaded": false,
+      "photo_id": "414633167",
+      "pro_badge": "standard",
+      "text": "Cross section through the skin ellipse overyling the tumor",
+      "token": null,
+      "w": "240",
+      "x": "84",
+      "y": "71"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "69",
+      "id": "72157594577147699",
+      "loaded": false,
+      "photo_id": "414633167",
+      "pro_badge": "standard",
+      "text": "Tela subcutanea underlying the tumor",
+      "token": null,
+      "w": "302",
+      "x": "93",
+      "y": "350"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "225",
+      "id": "72157594577148827",
+      "loaded": false,
+      "photo_id": "414633167",
+      "pro_badge": "standard",
+      "text": "The tumor itself had a variegated consistency and coloration",
+      "token": null,
+      "w": "409",
+      "x": "24",
+      "y": "132"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "119fe89e00",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1173366063,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "e4bef3a56d",
+  "server": "183",
+  "sizes": {
+    "Large": {
+      "height": 880,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1375,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_917ee06c3e_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1760,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_be30749876_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 430,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 550,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 688,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2824,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_119fe89e00_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/o/",
+      "width": 3286
+    },
+    "Small": {
+      "height": 206,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 275,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 344,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 86,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_e4bef3a56d_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 2640,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/183/414633167_1b6aa10d39_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/414633167/sizes/3k/",
+      "width": 3072
+    }
+  },
+  "tags": [
+    "skin",
+    "neuroendocrine",
+    "carcinoma",
+    "merkelcell",
+    "merkel",
+    "dermatopathology",
+    "gross",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2007-03-08 09:26:34",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Merkel Cell Carcinoma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/414633167/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 17229
+}

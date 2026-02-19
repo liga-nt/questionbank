@@ -1,0 +1,431 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 7,
+  "dateuploaded": "1179341096",
+  "description": "400X, compensated polarized microscopy. Note that the vertically oriented crystal is yellow, while the horizontal ones are blue. This phenomenon is called &quot;negative birefringence.&quot; Depending on the orientation of your polarizers and compensator, the colors may be reversed. This is why it's a good idea to keep a known urate control at hand. For that I use a tissue section of a gouty tophus, processed anhydrously, which is packed with the needle-like urate crystals.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "0.4",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/4.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "4.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "242",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "2",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "21.4 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "5ee6d9a48bb4725fa830d10e6095755c",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "501118522",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781576,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "74858f3e3f",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1179341096,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "6eb851050b",
+  "server": "218",
+  "sizes": {
+    "Large": {
+      "height": 735,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 967,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_8f5365a16a_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/h/",
+      "width": 1347
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 359,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 459,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 574,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 967,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_74858f3e3f_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/o/",
+      "width": 1347
+    },
+    "Small": {
+      "height": 172,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 230,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 287,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 72,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/218/501118522_6eb851050b_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/501118522/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "uricacid",
+    "monosodiumurate",
+    "gout",
+    "urate",
+    "crystal",
+    "joint",
+    "synovitis",
+    "arthritis",
+    "purine",
+    "photomicrograph"
+  ],
+  "taken": "2007-05-16 13:44:56",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Gout: monosodium urate crystals in joint fluid",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/501118522/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 20309
+}

@@ -1,0 +1,334 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 35,
+  "dateuploaded": "1164304351",
+  "description": "This photo of an opened oviduct with an ectopic pregnancy features a spectacularly well preserved 10-millimeter embryo. It is uncommon to see any embryo at all in an ectopic, and for one to be this well preserved (and undisturbed by the prosector's knife) is quite unusual.\n\nEven an embryo this tiny shows very distinct anatomic features, including tail, limb buds, heart (which actually protrudes from the chest), eye cups, cornea/lens, brain, and prominent segmentation into somites. The gestational sac is surrounded by a myriad of chorionic villi resembling elongate party balloons. This embryo is about five weeks old (or seven weeks in the biologically misleading but eminently practical dating system used in obstetrics).\n\nThe photo was taken on Kodak Elite 200 slide film, with a Minolta X-370 camera and 100mm f/4 Rokkor bellows lens at near-full extension. The formalin-fixed specimen was immersed in tapwater and pinned to a tray lined with black velvet. The exposure was 1/4 second at f/8.\n\n\nThis image found its way to Wikipedia and on 29 Nov 2006 was <a href=\"http://en.wikipedia.org/wiki/Wikipedia:Featured_picture_candidates/Image:Tubal_Pregnancy_with_embryo.jpg\" rel=\"noreferrer nofollow\">promoted to the status of Featured Picture</a>. It was Wikipedia's <a href=\"http://en.wikipedia.org/wiki/Wikipedia:Picture_of_the_day/March_2007\" rel=\"noreferrer nofollow\">Picture of the Day for March 21, 2007</a>.\n\nMore recently, I added an image of a <a href=\"http://www.flickr.com/photos/euthman/548063929/\">nine-week embryo</a> to my Photostream. What a difference two weeks makes!\n\nGoing backwards in time, I have an image of a <a href=\"http://www.flickr.com/photos/euthman/3944578509/\">4- to 5-week embryo</a>, which I also found in a tubal pregnancy.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "285 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "285",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "285 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "285",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2006:11:23 11:48:57",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:226935f4-7c79-11db-b545-98304d2247da",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:1694c724-7c79-11db-b545-98304d2247da",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "304334264",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781579,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "8cba67ad75",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1164304351,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "8cba67ad75",
+  "server": "120",
+  "sizes": {
+    "Large": {
+      "height": 1024,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/l/",
+      "width": 959
+    },
+    "Large 1600": {
+      "height": 1600,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_e506e11194_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/h/",
+      "width": 1499
+    },
+    "Large 2048": {
+      "height": 2000,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8ab272f1e0_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/k/",
+      "width": 1874
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/m/",
+      "width": 469
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/z/",
+      "width": 600
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/c/",
+      "width": 750
+    },
+    "Original": {
+      "height": 2000,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/o/",
+      "width": 1874
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/s/",
+      "width": 225
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/n/",
+      "width": 300
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/w/",
+      "width": 375
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/120/304334264_8cba67ad75_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/304334264/sizes/t/",
+      "width": 94
+    }
+  },
+  "tags": [
+    "embryo",
+    "human",
+    "ectopic",
+    "gestationalsac",
+    "10mm",
+    "5week",
+    "7week",
+    "gross",
+    "specimen",
+    "pathology",
+    "chorionicvilli"
+  ],
+  "taken": "2000-01-01 00:00:00",
+  "takengranularity": 8,
+  "takenunknown": 0,
+  "title": "Human Embryo (7th week of pregnancy)",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/304334264/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 170499
+}

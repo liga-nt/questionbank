@@ -1,0 +1,245 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1310343066",
+  "description": "This is a scan of an Ektachrome transparency of a 2001 case. The tumor measured 6.5 cm in greatest dimension and was excised with a margin of uninvolved gastric wall. I do not have long-term follow-up information on this case.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "2400 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "2400",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "2400 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "2400",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 7,
+  "id": "5924349274",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781526,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "83",
+      "id": "72157627165185286",
+      "loaded": false,
+      "photo_id": "5924349274",
+      "pro_badge": "standard",
+      "text": "Mucosal ulcer",
+      "token": null,
+      "w": "91",
+      "x": "341",
+      "y": "94"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "38",
+      "id": "72157627165187022",
+      "loaded": false,
+      "photo_id": "5924349274",
+      "pro_badge": "standard",
+      "text": "Normal gastric mucosa",
+      "token": null,
+      "w": "73",
+      "x": "328",
+      "y": "13"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "83a7f59c7e",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1310343066,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "d752fd8680",
+  "server": "6123",
+  "sizes": {
+    "Large": {
+      "height": 685,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1071,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_fa8304b21d_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1371,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_e2ce2b8a81_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 335,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 428,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 535,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2104,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_83a7f59c7e_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/o/",
+      "width": 3144
+    },
+    "Small": {
+      "height": 161,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 214,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 268,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_d752fd8680_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 2056,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/6123/5924349274_b87ead1939_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5924349274/sizes/3k/",
+      "width": 3072
+    }
+  },
+  "tags": [
+    "gist",
+    "gastrointestinalstromaltumor",
+    "sarcoma",
+    "stomach",
+    "pathology",
+    "gross",
+    "specimen"
+  ],
+  "taken": "2011-07-10 19:11:06",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Stomach: Gastrointestinal stromal tumor (2001, gross)",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/5924349274/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 7788
+}

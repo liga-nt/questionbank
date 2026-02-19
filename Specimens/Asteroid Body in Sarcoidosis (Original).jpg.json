@@ -1,0 +1,316 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 2,
+  "dateuploaded": "1194195802",
+  "description": "Asteroid body in a Langhans giant cell in a case of sarcoidosis.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "376 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "376",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "376 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "376",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:11:04 10:56:41",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "120",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:16c5b1fb-8c5f-11dc-99ab-887a679a72b9",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:76fe0e68-8c4c-11dc-99ab-887a679a72b9",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "1858194397",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781573,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "d3f615d305",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1194195802,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "11eb567161",
+  "server": "2281",
+  "sizes": {
+    "Large": {
+      "height": 683,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/l/",
+      "width": 1024
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 534,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 683,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_d3f615d305_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/o/",
+      "width": 1024
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2281/1858194397_11eb567161_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1858194397/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "sarcoid",
+    "sarcoidosis",
+    "granuloma",
+    "epithelioid",
+    "asteroid",
+    "langhans",
+    "pathology",
+    "specimen",
+    "photomicrograph"
+  ],
+  "taken": "2007-11-04 10:56:41",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Asteroid Body in Sarcoidosis",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/1858194397/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 16870
+}

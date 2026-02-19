@@ -1,0 +1,45 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Questions collection - authenticated users can read and write
+    match /questions/{questionId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+
+    // AI Analysis collection - authenticated users can read and write
+    match /aiAnalysis/{analysisId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+
+    // Generated questions collection - authenticated users can read and write
+    match /generatedQuestions/{questionId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+
+    // Specimen images collection - authenticated users can read (writes via admin SDK only)
+    match /specimenImages/{imageId} {
+      allow read: if isAuthenticated();
+    }
+
+    // Saved images collection - authenticated users can read and write
+    match /savedImages/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+
+    // Review sessions collection - users can only access their own sessions
+    match /reviewSessions/{sessionId} {
+      allow read, write: if isAuthenticated() &&
+        resource.data.reviewerId == request.auth.token.email;
+    }
+  }
+}

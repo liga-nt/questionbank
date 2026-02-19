@@ -1,0 +1,470 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1230755199",
+  "description": "This Giemsa prep shows nuclear pseudoinclusions nicely.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:12:18 14:37:30",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.014 sec (1/71)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/71",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2008:12:18 14:37:30",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2008:12:18 14:37:30",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "7595ce49bb9210646e2b73384adf14e8",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "3153794407",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781559,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "24",
+      "id": "72157611964020776",
+      "loaded": false,
+      "photo_id": "3153794407",
+      "pro_badge": "standard",
+      "text": "Nucleus with pseudoinclusion",
+      "token": null,
+      "w": "20",
+      "x": "242",
+      "y": "211"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "769f914549",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1230755199,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "2a9d2c08d1",
+  "server": "3205",
+  "sizes": {
+    "Large": {
+      "height": 684,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 954,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_a2ba8e79c1_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/h/",
+      "width": 1428
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 334,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 428,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 534,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 954,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_769f914549_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/o/",
+      "width": 1428
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 214,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3205/3153794407_2a9d2c08d1_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3153794407/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "fna",
+    "cytology",
+    "fineneedleaspirate",
+    "thyroid",
+    "papillarycarcinoma",
+    "photomicrograph"
+  ],
+  "taken": "2008-12-18 14:37:30",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Papillary Carcinoma of Thyroid, FNA",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/3153794407/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 3947
+}

@@ -1,0 +1,475 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1173295555",
+  "description": "This classic example of a noncaseating granuloma was an incidental finding in the axillary lymph node from a mastectomy specimen of a 46-year-old woman. Similar granulomas were seen in one other node, and yet another node had a deposit of metastatic breast carcinoma.\n\nSpecial stains for fungi and acid-fast organisms were negative.\n\nH&amp;E, 200X.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:03:07 13:21:44",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.004 sec (1/277)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/277",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/4.5",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "4.5",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "200",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2007:03:07 13:21:44",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2007:03:07 13:21:44",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Spot",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "16.4 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "280456f0c1317d6901591714336761e5",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "413882702",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781577,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "352",
+      "id": "72157594575759370",
+      "loaded": false,
+      "photo_id": "413882702",
+      "pro_badge": "standard",
+      "text": "Granuloma consisting of epithelioid histiocytes",
+      "token": null,
+      "w": "327",
+      "x": "78",
+      "y": "46"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "74",
+      "id": "72157594575760127",
+      "loaded": false,
+      "photo_id": "413882702",
+      "pro_badge": "standard",
+      "text": "Langhans giant cell in granuloma",
+      "token": null,
+      "w": "79",
+      "x": "241",
+      "y": "138"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "cebbfa530c",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1173295555,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "3cdec8ddd3",
+  "server": "128",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 465,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 596,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 684,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/c/",
+      "width": 735
+    },
+    "Original": {
+      "height": 684,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_cebbfa530c_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/o/",
+      "width": 735
+    },
+    "Small": {
+      "height": 223,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 298,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 372,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 93,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/128/413882702_3cdec8ddd3_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/413882702/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "granuloma",
+    "giantcell",
+    "langhans",
+    "granulomatous",
+    "sarcoid",
+    "sarcoidosis",
+    "photomicrograph",
+    "pathology",
+    "specimen",
+    "lymphnode"
+  ],
+  "taken": "2007-03-07 13:21:44",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Noncaseating Granuloma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/413882702/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 14563
+}

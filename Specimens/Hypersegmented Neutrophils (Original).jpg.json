@@ -1,0 +1,202 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1507149193",
+  "description": "Peripheral blood film in a 40ish pancytopenic patient who has been treated for ovarian cancer by chemotherapy. ",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Original Transmission Reference",
+      "loaded": false,
+      "raw": "kooGd9pyYq0RfBdhGYoz",
+      "tag": "OriginalTransmissionReference",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 5,
+  "id": "36831145373",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781498,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "218b45edcd",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1507149193,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "47e99cf81c",
+  "server": "4501",
+  "sizes": {
+    "Large": {
+      "height": 690,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/l/",
+      "width": 960
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 359,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 460,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 575,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 690,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_218b45edcd_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/o/",
+      "width": 960
+    },
+    "Small": {
+      "height": 173,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 230,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 288,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 72,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4501/36831145373_47e99cf81c_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/36831145373/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "hematology",
+    "specimen",
+    "photomicrograph",
+    "granulocyte",
+    "neutrophil",
+    "hypersegmentedneutrophil",
+    "peripheralblood",
+    "bloodsmear",
+    "megaloblastic"
+  ],
+  "taken": "2017-10-04 15:29:33",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Hypersegmented Neutrophils",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/36831145373/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 2929
+}

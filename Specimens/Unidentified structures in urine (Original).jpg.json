@@ -1,0 +1,419 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 6,
+  "dateuploaded": "1155655492",
+  "description": "In addition to numerous neutrophils and bacteria, this urine specimen showed many of these round to oval structures. They are refractile but not birefringent. They don't appear pigmented on direct exam.\n\nAddendum: I have also learned that the patient is on lymphoma chemotherapy.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.167 sec (1/6)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/6",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.4",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.4",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "1",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Spot",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "15.3 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.0",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contact",
+      "loaded": false,
+      "raw": "<picasastamp/>\n",
+      "tag": "Contact",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "216030298",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781580,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "37",
+      "id": "72157594513859612",
+      "loaded": false,
+      "photo_id": "216030298",
+      "pro_badge": "standard",
+      "text": "Bacterium in background",
+      "token": null,
+      "w": "36",
+      "x": "188",
+      "y": "370"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "d619f9abb5",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1155655492,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "d619f9abb5",
+  "server": "58",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 420,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 538,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/z/",
+      "width": 640
+    },
+    "Original": {
+      "height": 604,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/o/",
+      "width": 719
+    },
+    "Small": {
+      "height": 202,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 269,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 336,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 84,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/58/216030298_d619f9abb5_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/216030298/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "urine",
+    "urinalysis",
+    "unidentified"
+  ],
+  "taken": "2006-08-15 08:24:52",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Unidentified structures in urine",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/216030298/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 21327
+}

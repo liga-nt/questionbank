@@ -9,13 +9,15 @@
 <div class="min-h-screen bg-gray-50">
     <nav class="bg-gray-800 text-white p-4">
         <div class="container mx-auto flex justify-between items-center">
-            <a href="/" class="text-xl font-bold">Clean Read</a>
+            <a href="/" class="text-xl font-bold">Question Magic</a>
             
             <div class="flex gap-4 items-center">
                 {#if $session.loading}
                     <span>Loading...</span>
                 {:else if $session.loggedIn}
-                    <a href="/dashboard" class="hover:text-gray-300">Dashboard</a>
+                    <a href="/review" class="hover:text-gray-300">Review</a>
+                    <a href="/accepted" class="hover:text-gray-300">Accepted</a>
+                    <a href="/images" class="hover:text-gray-300">Images</a>
                     <span>{$session.user.email}</span>
                     <button 
                         on:click={async () => {

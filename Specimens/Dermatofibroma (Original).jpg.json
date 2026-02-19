@@ -1,0 +1,489 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1265746329",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2010:01:19 16:10:10",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.005 sec (1/194)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/194",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.3",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.3",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2010:01:19 16:10:10",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2010:01:19 16:10:10",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "404a881cdaf964db10a7048bd90b67ca",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "4344426358",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1753132969,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "41",
+      "id": "72157623391426792",
+      "loaded": false,
+      "photo_id": "4344426358",
+      "pro_badge": "standard",
+      "text": "Clear (grenz) zone between dermal tumor and hyperplastic epidermis",
+      "token": null,
+      "w": "154",
+      "x": "185",
+      "y": "51"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "177",
+      "id": "72157623391430116",
+      "loaded": false,
+      "photo_id": "4344426358",
+      "pro_badge": "standard",
+      "text": "Ill-defined dermal proliferation of bland spindle cells",
+      "token": null,
+      "w": "236",
+      "x": "138",
+      "y": "97"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "49",
+      "id": "72157623391435048",
+      "loaded": false,
+      "photo_id": "4344426358",
+      "pro_badge": "standard",
+      "text": "Huperplastic, papillomatous epidermis immediately over the tumor",
+      "token": null,
+      "w": "92",
+      "x": "80",
+      "y": "24"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "912338ea58",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1265746329,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "3e552cd9bd",
+  "server": "2763",
+  "sizes": {
+    "Large": {
+      "height": 773,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1209,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_fe877008df_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/h/",
+      "width": 1600
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 378,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 483,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 604,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1349,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_912338ea58_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/o/",
+      "width": 1786
+    },
+    "Small": {
+      "height": 181,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 242,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 302,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 76,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2763/4344426358_3e552cd9bd_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4344426358/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "skin",
+    "dermatofibroma",
+    "fibroushistiocytoma",
+    "dermatopathology",
+    "pathology",
+    "specimen",
+    "photomicrograph"
+  ],
+  "taken": "2010-01-19 16:10:10",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Dermatofibroma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/4344426358/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 5497
+}

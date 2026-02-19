@@ -1,0 +1,626 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 10,
+  "dateuploaded": "1216322218",
+  "description": "This normal ovary was removed in the course of a hysterectomy for uterine disease. The bright yellow corpus luteum is fully developed, as it would be in the mid-luteal phase of the menstrual cycle following ovulation. The corpus luteum produces progesterone, which supports the endometrium's ability to accommodate the implanted conceptus. If a conceptus implants, the corpus luteum grows even bigger, to form the so-called &quot;corpus luteum of pregnancy.&quot; If no pregnancy occurs, the corpus luteum shrinks dramatically to become a corpus albicans. This ovary also sports several corpora albicantia from previous months' cycles, one of which is marked.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON CORPORATION",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "NIKON D200",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:07:17 14:02:59",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.033 sec (1/30)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/30",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/8.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "8.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Aperture-priority AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2008:07:17 14:02:59",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2008:07:17 14:02:59",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+1/3 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+1/3",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "2.8",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Center-weighted average",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "50 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "50.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time",
+      "loaded": false,
+      "raw": "00",
+      "tag": "SubSecTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "00",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "00",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "CFAPattern",
+      "loaded": false,
+      "raw": "[Green,Red][Blue,Green]",
+      "tag": "CFAPattern",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Custom Rendered",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "CustomRendered",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Manual",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Zoom Ratio",
+      "loaded": false,
+      "raw": "1",
+      "tag": "DigitalZoomRatio",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "75 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Gain Control",
+      "loaded": false,
+      "raw": "None",
+      "tag": "GainControl",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contrast",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Contrast",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Saturation",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Saturation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sharpness",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Sharpness",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Distance Range",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "SubjectDistanceRange",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "3e9ecb2fa5a9f565d0af5eeeb8030285",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.7",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "2678061394",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "1",
+  "ispublic": true,
+  "lastupdate": 1750781565,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "271",
+      "id": "72157606225937001",
+      "loaded": false,
+      "photo_id": "2678061394",
+      "pro_badge": "standard",
+      "text": "Corpus luteum from current menstrual cycle",
+      "token": null,
+      "w": "294",
+      "x": "44",
+      "y": "7"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "49",
+      "id": "72157606225943435",
+      "loaded": false,
+      "photo_id": "2678061394",
+      "pro_badge": "standard",
+      "text": "Corpus albicans from a previous month's cycle.",
+      "token": null,
+      "w": "65",
+      "x": "405",
+      "y": "338"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "321a112338",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1216322218,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "a98eb84278",
+  "server": "3176",
+  "sizes": {
+    "Large": {
+      "height": 979,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1530,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_1c040aaf52_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1959,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_40aba77bf2_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 478,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 612,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 765,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2199,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_321a112338_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/o/",
+      "width": 2299
+    },
+    "Small": {
+      "height": 230,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 306,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 383,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 96,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3176/2678061394_a98eb84278_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2678061394/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "ovary",
+    "human",
+    "corpusluteum",
+    "ovarian",
+    "gross",
+    "anatomy",
+    "anatomical",
+    "specimen"
+  ],
+  "taken": "2008-07-17 14:02:59",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Human Ovary with Fully Developed Corpus Luteum",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/2678061394/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 45264
+}

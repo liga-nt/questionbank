@@ -1,0 +1,732 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1631235053",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "240",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "240",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON CORPORATION",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "NIKON Z 7",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Luminar 4",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2021:09:09 19:19:24",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Artist",
+      "loaded": false,
+      "raw": "Ed Uthman,MD      uthman@airmail.net",
+      "tag": "Artist",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.017 sec (1/60)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/60",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/8.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "8.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Aperture-priority AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "200",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensitivity Type",
+      "loaded": false,
+      "raw": "Recommended Exposure Index",
+      "tag": "SensitivityType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Recommended Exposure Index",
+      "loaded": false,
+      "raw": "200",
+      "tag": "RecommendedExposureIndex",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0231",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2021:09:09 14:07:44",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2021:09:09 14:07:44",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+1 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+1",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "On, Return not detected",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "50 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "50.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time",
+      "loaded": false,
+      "raw": "88",
+      "tag": "SubSecTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "88",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "88",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Custom Rendered",
+      "loaded": false,
+      "raw": "Custom",
+      "tag": "CustomRendered",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "50 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Gain Control",
+      "loaded": false,
+      "raw": "None",
+      "tag": "GainControl",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contrast",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Contrast",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Saturation",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Saturation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sharpness",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Sharpness",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Distance Range",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "SubjectDistanceRange",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "da543b2f7ea18feb90cd26f6a235bf7c",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Info",
+      "loaded": false,
+      "raw": "50mm f/2.8",
+      "tag": "LensInfo",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "LensMake",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Model",
+      "loaded": false,
+      "raw": "NIKKOR Z MC 50mm f/2.8",
+      "tag": "LensModel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Serial Number",
+      "loaded": false,
+      "raw": "20005213",
+      "tag": "LensSerialNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Coded Character Set",
+      "loaded": false,
+      "raw": "UTF8",
+      "tag": "CodedCharacterSet",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Envelope Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "EnvelopeRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "2",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date Created",
+      "loaded": false,
+      "raw": "2021:09:09",
+      "tag": "DateCreated",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Time Created",
+      "loaded": false,
+      "raw": "14:07:44-08:00",
+      "tag": "TimeCreated",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Creation Date",
+      "loaded": false,
+      "raw": "2021:09:09",
+      "tag": "DigitalCreationDate",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Creation Time",
+      "loaded": false,
+      "raw": "14:07:44-08:00",
+      "tag": "DigitalCreationTime",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Ed Uthman,MD      uthman@airmail",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "a3b29060d5967672a0134168cc719ddf",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP Core 5.4.0",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Number",
+      "loaded": false,
+      "raw": "1401",
+      "tag": "ImageNumber",
+      "tagspace": "XMP-aux",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens",
+      "loaded": false,
+      "raw": "50.0 mm f/2.8",
+      "tag": "Lens",
+      "tagspace": "XMP-aux",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Creator",
+      "loaded": false,
+      "raw": "Ed Uthman,MD      uthman@airmail.net",
+      "tag": "Creator",
+      "tagspace": "XMP-dc",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Serial Number",
+      "loaded": false,
+      "raw": "3029356",
+      "tag": "SerialNumber",
+      "tagspace": "XMP-exifEX",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Info",
+      "loaded": false,
+      "raw": "50mm f/2.8",
+      "tag": "LensInfo",
+      "tagspace": "XMP-exifEX",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Creator Tool",
+      "loaded": false,
+      "raw": "Luminar 4",
+      "tag": "CreatorTool",
+      "tagspace": "XMP-xmp",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Rating",
+      "loaded": false,
+      "raw": "0",
+      "tag": "Rating",
+      "tagspace": "XMP-xmp",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 66,
+  "id": "51441868574",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781488,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "19fc6cbea6",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1631235053,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "e0da618e38",
+  "server": "65535",
+  "sizes": {
+    "Large": {
+      "height": 918,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1434,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_203dd9a01a_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1836,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_049dff1212_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 448,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 574,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 717,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 3379,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_19fc6cbea6_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/o/",
+      "width": 3770
+    },
+    "Small": {
+      "height": 215,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 287,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 359,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 90,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_e0da618e38_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 2753,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_39f6726861_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/3k/",
+      "width": 3072
+    },
+    "X-Large 4K": {
+      "height": 3379,
+      "label": "X-Large 4K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51441868574_6655a45a6b_4k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51441868574/sizes/4k/",
+      "width": 3770
+    }
+  },
+  "tags": [
+    "pathology",
+    "gross",
+    "specimen",
+    "adenocarcinoma",
+    "colon",
+    "colorectal",
+    "colonic"
+  ],
+  "taken": "2021-09-09 14:07:44",
+  "takengranularity": 0,
+  "takenunknown": "0",
+  "title": "Colon Adenocarcinoma (gross) NZ7_1389",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/51441868574/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 827
+}

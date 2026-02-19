@@ -1,0 +1,450 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 2,
+  "dateuploaded": "1239201819",
+  "description": "This was painful to examine. About half the cells on the prep had herpervirus inclusions. To add to this patient's pain, she's an inmate in a county jail.\n\nThis is how the Blues gets written.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2009:04:03 18:00:27",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.1 sec (1/10)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/10",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/4.5",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "4.5",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2009:04:03 18:00:27",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2009:04:03 18:00:27",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "26 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "26.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "c935ca6fc75f67f32b87c68c3fbf8230",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "3423422881",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781557,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "72",
+      "id": "72157616416286813",
+      "loaded": false,
+      "photo_id": "3423422881",
+      "pro_badge": "standard",
+      "text": "Infected nucleus with virus inclusion",
+      "token": null,
+      "w": "76",
+      "x": "329",
+      "y": "201"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "381377b9bc",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1239201819,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "2cdef3f8ba",
+  "server": "3383",
+  "sizes": {
+    "Large": {
+      "height": 943,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/l/",
+      "width": 1024
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 461,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 590,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 737,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1031,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_381377b9bc_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/o/",
+      "width": 1119
+    },
+    "Small": {
+      "height": 221,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 295,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 369,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 92,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3383/3423422881_2cdef3f8ba_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/3423422881/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "herpes",
+    "herpesvirus",
+    "papsmear",
+    "surepath",
+    "autocyte",
+    "cytology",
+    "cytopathology",
+    "photomicrograph",
+    "papanicolaou"
+  ],
+  "taken": "2009-04-03 18:00:27",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Herpes-Infected Cells in SurePath Pap Smear",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/3423422881/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 6678
+}

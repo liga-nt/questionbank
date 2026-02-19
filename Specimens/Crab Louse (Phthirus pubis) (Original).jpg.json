@@ -1,0 +1,332 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 6,
+  "dateuploaded": "1194187759",
+  "description": "Fresh wet mount from pubic combing.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "402 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "402",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "402 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "402",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:11:04 08:40:14",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "120",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:2df57e14-8c49-11dc-99ab-887a679a72b9",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:2df57e0a-8c49-11dc-99ab-887a679a72b9",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "1856546189",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781573,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "6b7ac14712",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1194187759,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "f2b607947c",
+  "server": "2314",
+  "sizes": {
+    "Large": {
+      "height": 683,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1067,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_ea80dddc8c_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1365,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_d9d9c9493b_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 533,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1608,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_6b7ac14712_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/o/",
+      "width": 2412
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2314/1856546189_f2b607947c_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1856546189/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "louse",
+    "crab",
+    "crabs",
+    "phthiruspubis",
+    "crablouse",
+    "wetmount",
+    "photomicrogarph",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2007-11-04 08:40:14",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Crab Louse (Phthirus pubis)",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/1856546189/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 18384
+}

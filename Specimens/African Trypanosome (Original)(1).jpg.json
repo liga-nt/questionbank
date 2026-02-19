@@ -1,0 +1,256 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 2,
+  "dateuploaded": "1350394309",
+  "description": "Photo by Margaret Uthman, MD.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0220",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "4f97caa6c61e331bc34d5b157236eacb",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Width",
+      "loaded": false,
+      "raw": "1600",
+      "tag": "RelatedImageWidth",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Height",
+      "loaded": false,
+      "raw": "1200",
+      "tag": "RelatedImageHeight",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 9,
+  "id": "8093712590",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781513,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "30e2a0941b",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1350394309,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "be346effc2",
+  "server": "8049",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/z/",
+      "width": 640
+    },
+    "Original": {
+      "height": 434,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_30e2a0941b_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/o/",
+      "width": 651
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/8049/8093712590_be346effc2_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/8093712590/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "gambia",
+    "sleepingsickness",
+    "trypanosomagambiense",
+    "trypanosome",
+    "trypanosomiasis",
+    "peripheralbloodsmear",
+    "pbs"
+  ],
+  "taken": "2012-10-16 08:31:49",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "African Trypanosome",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/8093712590/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 3037
+}

@@ -1,0 +1,459 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 2,
+  "dateuploaded": "1267824135",
+  "description": "Very scant endocervical curettage (ECC) specimen from 28-year-old woman with Pap (from another lab) called high-grade squamous intraepithelial lesion. There was also a cervical biopsy specimen that had benign columnar epithelium only. \n\nThe initial cut through the ECC specimen showed just a tiny bit of distorted columnar epithelium, which was very unimpressive. It bothered me enough to order these deepers, which raise the proverbial red flag. I still don't think this is enough to make a definitive diagnosis, but I spoke with the gynecologist, and he is going to proceed with a LEEP cone. He is also having Quest send the Pap to me for correlation.\n\nEven in this tiny piece, you can tell the epithelium is probably endocervical (rather than endometrial) because of the mucin content. You can see at  least one mitosis here. Looking through all the levels, I counted a total of four mitotic figures.\n\nNote to patients: When you are sent for a cervical biopsy to evaluate an abnormal Pap, it is very important that the pathologist who examines the biopsy also looks at the abnormal Pap at the same time. If both specimens were sent to the same lab, this is done automatically. If for some reason the biopsy has to be sent to a lab different from the one that read the Pap, YOU MUST INSIST that your doctor request the Pap be sent to the biopsy lab for correlation. Don't let them talk you out of it. This is really important!",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2010:03:05 16:01:11",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.007 sec (1/138)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/138",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.3",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.3",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2010:03:05 16:01:11",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2010:03:05 16:01:11",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "3743ff87c1207822c9ccb4f7dfa59e28",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "4409667534",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781547,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "26",
+      "id": "72157623436957149",
+      "loaded": false,
+      "photo_id": "4409667534",
+      "pro_badge": "standard",
+      "text": "mitosis",
+      "token": null,
+      "w": "21",
+      "x": "249",
+      "y": "300"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "ff071fc5a8",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1267824135,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "c510a4ba1f",
+  "server": "2761",
+  "sizes": {
+    "Large": {
+      "height": 683,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1029,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c299fd763d_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/h/",
+      "width": 1543
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 534,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1029,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_ff071fc5a8_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/o/",
+      "width": 1543
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2761/4409667534_c510a4ba1f_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/4409667534/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "ecc",
+    "endocervical",
+    "endocervicalcurettage",
+    "endocervicaldysplasia",
+    "ais",
+    "adenocarcinomainsitu",
+    "cervix",
+    "cervical",
+    "pathology",
+    "specimen",
+    "photomicrograph"
+  ],
+  "taken": "2010-03-05 16:01:11",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Near-miss of Possible Adenocarcinoma in situ",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/4409667534/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 7607
+}

@@ -1,0 +1,427 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1329328288",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.014 sec (1/69)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/69",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "cd2b079b53f086a931bdae7266749543",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Width",
+      "loaded": false,
+      "raw": "2048",
+      "tag": "RelatedImageWidth",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Height",
+      "loaded": false,
+      "raw": "1536",
+      "tag": "RelatedImageHeight",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 8,
+  "id": "6881958781",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781517,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "9cae578119",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1329328288,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "3b666f614c",
+  "server": "7196",
+  "sizes": {
+    "Large": {
+      "height": 1024,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/l/",
+      "width": 682
+    },
+    "Large 1600": {
+      "height": 1600,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_1e85afdd09_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/h/",
+      "width": 1066
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/m/",
+      "width": 333
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/z/",
+      "width": 427
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/c/",
+      "width": 533
+    },
+    "Original": {
+      "height": 1640,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_9cae578119_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/o/",
+      "width": 1093
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/s/",
+      "width": 160
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/n/",
+      "width": 213
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/w/",
+      "width": 267
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7196/6881958781_3b666f614c_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6881958781/sizes/t/",
+      "width": 67
+    }
+  },
+  "tags": [
+    "whipplesdisease",
+    "whippledisease",
+    "tropherymawhipplei",
+    "tropherymawhippelii",
+    "pas",
+    "periodicacidschiff",
+    "duodenum",
+    "smallbowel",
+    "smallintestine",
+    "biopsy",
+    "pathology",
+    "specimen",
+    "photomicrograph",
+    "taxonomy:binomial=tropherymawhipplei",
+    "taxonomy:binomial=tropherymawhippelii"
+  ],
+  "taken": "2012-02-15 11:51:28",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Whipple's Disease, PAS",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/6881958781/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 3456
+}

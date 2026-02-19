@@ -1,0 +1,707 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 4,
+  "dateuploaded": "1175198772",
+  "description": "This ascending colon tumor shows two distinct components, 1) a non-invasive villous adenoma on the right of the image, giving rise to 2) an invasive mucinous carcinoma on the left. The latter tumor has interrupted the ribbon-like contour of the muscularis propria. Despite the transmural invasion, all 19 lymph nodes were negative for tumor.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "300 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "300",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "300 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "300",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON CORPORATION",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "NIKON D2X",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:04:18 06:10:52",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Artist",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "Artist",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.067 sec (1/15)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/15",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/8.0",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "8.0",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Aperture-priority AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2007:03:29 10:48:38",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2007:03:29 10:48:38",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+2/3 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+2/3",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "2.8",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Center-weighted average",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "50 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "50.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time",
+      "loaded": false,
+      "raw": "15",
+      "tag": "SubSecTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "15",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "15",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "CFAPattern",
+      "loaded": false,
+      "raw": "[Red,Green][Green,Blue]",
+      "tag": "CFAPattern",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Custom Rendered",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "CustomRendered",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Manual",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Zoom Ratio",
+      "loaded": false,
+      "raw": "1",
+      "tag": "DigitalZoomRatio",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "75 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Gain Control",
+      "loaded": false,
+      "raw": "None",
+      "tag": "GainControl",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contrast",
+      "loaded": false,
+      "raw": "Low",
+      "tag": "Contrast",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Saturation",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Saturation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sharpness",
+      "loaded": false,
+      "raw": "Normal",
+      "tag": "Sharpness",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Distance Range",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "SubjectDistanceRange",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "f81793246f50f17cdae0dd7c78ffd639",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Version ID",
+      "loaded": false,
+      "raw": "2.2.0.0",
+      "tag": "GPSVersionID",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "2",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "350a81e5a2fcd2c75910c6ed694c5e95",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:51cc31be-ef03-11db-aef0-fe94a4792912",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Creator",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "Creator",
+      "tagspace": "XMP-dc",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:51cc31bb-ef03-11db-aef0-fe94a4792912",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "438990160",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781577,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "176",
+      "id": "72157600035003936",
+      "loaded": false,
+      "photo_id": "438990160",
+      "pro_badge": "standard",
+      "text": "Villous adenoma",
+      "token": null,
+      "w": "217",
+      "x": "262",
+      "y": "40"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "119",
+      "id": "72157600035284431",
+      "loaded": false,
+      "photo_id": "438990160",
+      "pro_badge": "standard",
+      "text": "Mucinous carcinoma with transmural invasion",
+      "token": null,
+      "w": "150",
+      "x": "89",
+      "y": "150"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "19e69d0a46",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1175198772,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "a4aa4ccf22",
+  "server": "181",
+  "sizes": {
+    "Large": {
+      "height": 624,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 974,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_9722d0d02b_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1247,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_96d322fde4_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 304,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 390,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 487,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 2425,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_19e69d0a46_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/o/",
+      "width": 3982
+    },
+    "Small": {
+      "height": 146,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 195,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 244,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 61,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_a4aa4ccf22_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/t/",
+      "width": 100
+    },
+    "X-Large 3K": {
+      "height": 1871,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_5a905004b8_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/3k/",
+      "width": 3072
+    },
+    "X-Large 4K": {
+      "height": 2425,
+      "label": "X-Large 4K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/181/438990160_7c7ec17532_4k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/438990160/sizes/4k/",
+      "width": 3982
+    }
+  },
+  "tags": [
+    "villousadenoma",
+    "villoseadenoma",
+    "adenocarcinoma",
+    "colon",
+    "bowel",
+    "cancer",
+    "gross",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2007-03-29 10:48:38",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Adenocarcinoma of Ascending Colon Arising in Villous Adenoma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/438990160/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 26108
+}

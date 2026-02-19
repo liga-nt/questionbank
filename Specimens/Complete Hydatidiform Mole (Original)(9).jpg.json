@@ -1,0 +1,181 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1631729235",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 66,
+  "id": "51479531243",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781488,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "6d6dffd8ac",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1631729235,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "14fced7c42",
+  "server": "65535",
+  "sizes": {
+    "Large": {
+      "height": 960,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/l/",
+      "width": 816
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/m/",
+      "width": 425
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/z/",
+      "width": 544
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/c/",
+      "width": 680
+    },
+    "Original": {
+      "height": 960,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_6d6dffd8ac_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/o/",
+      "width": 816
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/s/",
+      "width": 204
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/n/",
+      "width": 272
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/w/",
+      "width": 340
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51479531243_14fced7c42_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51479531243/sizes/t/",
+      "width": 85
+    }
+  },
+  "tags": [
+    "pathology",
+    "specimen",
+    "photomicrograph",
+    "completehydatidiformmole"
+  ],
+  "taken": "2021-09-15 13:05:12",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Complete Hydatidiform Mole",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/51479531243/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 270
+}

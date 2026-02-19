@@ -1,0 +1,318 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 6,
+  "dateuploaded": "1301113074",
+  "description": "Incidental finding at time of Caesarian section. The gynecologist was able to peel it off the ovary and leave the young woman with two presumably good ovaries.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0220",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "bbf97723f8100240c6e004e6aa18ed0c",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Width",
+      "loaded": false,
+      "raw": "2048",
+      "tag": "RelatedImageWidth",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Height",
+      "loaded": false,
+      "raw": "1530",
+      "tag": "RelatedImageHeight",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 6,
+  "id": "5560431170",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781531,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "66",
+      "id": "72157626354018192",
+      "loaded": false,
+      "photo_id": "5560431170",
+      "pro_badge": "standard",
+      "text": "tooth",
+      "token": null,
+      "w": "70",
+      "x": "179",
+      "y": "48"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "139",
+      "id": "72157626354020380",
+      "loaded": false,
+      "photo_id": "5560431170",
+      "pro_badge": "standard",
+      "text": "Rokitansky's nodule",
+      "token": null,
+      "w": "95",
+      "x": "134",
+      "y": "155"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "61a67cf013",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1301113074,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "50bb70acbc",
+  "server": "5188",
+  "sizes": {
+    "Large": {
+      "height": 683,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1068,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_113563deb9_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/h/",
+      "width": 1600
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 334,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 534,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1160,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_61a67cf013_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/o/",
+      "width": 1738
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 214,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5188/5560431170_50bb70acbc_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5560431170/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "ovary",
+    "ovarian",
+    "dermoid",
+    "teratoma",
+    "cystic",
+    "benign",
+    "pathology",
+    "gross",
+    "specimen",
+    "gynecology"
+  ],
+  "taken": "2011-03-25 23:17:54",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Mature Cystic Teratoma of the Ovary",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/5560431170/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 6451
+}

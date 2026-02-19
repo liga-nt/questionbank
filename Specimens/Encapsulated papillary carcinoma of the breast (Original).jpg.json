@@ -1,0 +1,378 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1417755675",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "72 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "72 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop CS4 Macintosh",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2014:12:04 22:56:54",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "Adobe XMP Core 4.2.2-c063 53.352624, 2008/07/30-18:05:41        ",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Format",
+      "loaded": false,
+      "raw": "image/jpeg",
+      "tag": "Format",
+      "tagspace": "XMP-dc",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Mode",
+      "loaded": false,
+      "raw": "RGB",
+      "tag": "ColorMode",
+      "tagspace": "XMP-photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ICCProfile Name",
+      "loaded": false,
+      "raw": "sRGB IEC61966-2.1",
+      "tag": "ICCProfileName",
+      "tagspace": "XMP-photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "XMP-tiff",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "XMP-tiff",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2014:12:04 22:31:57-06:00",
+      "tag": "CreateDate",
+      "tagspace": "XMP-xmp",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metadata Date",
+      "loaded": false,
+      "raw": "2014:12:04 22:56:54-06:00",
+      "tag": "MetadataDate",
+      "tagspace": "XMP-xmp",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "xmp.did:F77F117407206811A7BA978CAF8C002F",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Instance ID",
+      "loaded": false,
+      "raw": "xmp.iid:FB7F117407206811A7BA978CAF8C002F",
+      "tag": "InstanceID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Original Document ID",
+      "loaded": false,
+      "raw": "xmp.did:F77F117407206811A7BA978CAF8C002F",
+      "tag": "OriginalDocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 8,
+  "id": "15949284362",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781503,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "f9be9b2a1e",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1417755675,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "62597cfd16",
+  "server": "7516",
+  "sizes": {
+    "Large": {
+      "height": 853,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1333,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_f665d5ca19_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/h/",
+      "width": 1600
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 416,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 533,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 666,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1476,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_f9be9b2a1e_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/o/",
+      "width": 1772
+    },
+    "Small": {
+      "height": 200,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 267,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 333,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 83,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7516/15949284362_62597cfd16_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/15949284362/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "breast",
+    "cystic",
+    "malignant",
+    "encapsulatedpapillarycarcinoma",
+    "gross",
+    "specimen",
+    "pathology"
+  ],
+  "taken": "2014-12-04 22:56:54",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Encapsulated papillary carcinoma of the breast",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/15949284362/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 3054
+}

@@ -1,0 +1,502 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 4,
+  "dateuploaded": "1217604744",
+  "description": "This ovum is in a primary follicle in an ovary removed from a 42-year-old woman with a benign ovarian cyst. \n\nBaby girls are born with all the ova they will ever produce, popping out one (and occasionally two) every 28 days from puberty until menopause. When it's time for the egg's great adventure, the ovarian tissue that encases the anointed egg proliferates and becomes differentiated into granulosa and theca cells, producing the much larger, cystic Graafian follicle. When mature, the follicle ruptures, and the egg explodes from the torn surface of the ovary (occasionally producing a pain called &quot;mittelschmerz&quot;) and is swept up into the nearby fallopian tube, where, if sperm make the rendezvouz, it is fertlized and converted into a zygote that begins dividing. This early embryo continues its way down the tube and into the uterus, where it implants itself and develops into a baby.\n\n400X, Hematoxylin and eosin.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:08:01 10:30:34",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.2 sec (1/5)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/5",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/4.6",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "4.6",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2008:08:01 10:30:34",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2008:08:01 10:30:34",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "26.9 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "f955ce5b05f4fedf4dcd69b69b533607",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.7",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "2722043681",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781565,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "157",
+      "id": "72157606486676693",
+      "loaded": false,
+      "photo_id": "2722043681",
+      "pro_badge": "standard",
+      "text": "Ovum",
+      "token": null,
+      "w": "156",
+      "x": "170",
+      "y": "71"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "65",
+      "id": "72157606486678417",
+      "loaded": false,
+      "photo_id": "2722043681",
+      "pro_badge": "standard",
+      "text": "Nucleus",
+      "token": null,
+      "w": "70",
+      "x": "194",
+      "y": "117"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "21",
+      "id": "72157606483091836",
+      "loaded": false,
+      "photo_id": "2722043681",
+      "pro_badge": "standard",
+      "text": "Nucleolus",
+      "token": null,
+      "w": "23",
+      "x": "218",
+      "y": "126"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "4fec9b4d1a",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1217604744,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "da092547c3",
+  "server": "3161",
+  "sizes": {
+    "Large": {
+      "height": 768,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/l/",
+      "width": 1024
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 375,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 480,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 600,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 768,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_4fec9b4d1a_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/o/",
+      "width": 1024
+    },
+    "Small": {
+      "height": 180,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 240,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 300,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 75,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3161/2722043681_da092547c3_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2722043681/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "ovum",
+    "egg",
+    "woman",
+    "human",
+    "ovary",
+    "follicle",
+    "primaryfollicle",
+    "photomicrograph",
+    "anatomy",
+    "histology",
+    "specimen",
+    "reproduction"
+  ],
+  "taken": "2008-08-01 10:30:34",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Human Egg",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/2722043681/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 31314
+}

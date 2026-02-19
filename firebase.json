@@ -1,4 +1,11 @@
 {
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs20",
+    "gen": 2,
+    "codebase": "default",
+    "secrets": ["ANTHROPIC_API_KEY", "OPENAI_API_KEY", "DEEPSEEK_API_KEY"]
+  },
   "hosting": {
     "public": "build",
     "ignore": [
@@ -8,9 +15,24 @@
     ],
     "rewrites": [
       {
+        "source": "/api/images",
+        "function": "searchImages"
+      },
+      {
+        "source": "/api/image-original",
+        "function": "getOriginalImage"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }
     ]
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
   }
 }

@@ -1,0 +1,183 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 1,
+  "dateuploaded": "1336102698",
+  "description": "",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 8,
+  "id": "6994772308",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781515,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "5495108cd3",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1336102698,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "75db4749d8",
+  "server": "7138",
+  "sizes": {
+    "Large": {
+      "height": 640,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/l/",
+      "width": 960
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 533,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 640,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_5495108cd3_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/o/",
+      "width": 960
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7138/6994772308_75db4749d8_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6994772308/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "gallbladder",
+    "cholesterolpolyp",
+    "cholesterolosis",
+    "gross",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2012-05-03 22:36:11",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Cholesterol Polyps of Gallbladder",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/6994772308/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 3376
+}

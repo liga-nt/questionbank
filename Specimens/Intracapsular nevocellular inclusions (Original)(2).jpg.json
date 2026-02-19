@@ -1,0 +1,522 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 4,
+  "dateuploaded": "1222872525",
+  "description": "I wanted to confirm the diagnosis with immunostains, but unfortunately the area in question had already been cut through. However, I think it's safe to call the node negative for metastases, because, 1) the lesion is definitely intracapsular rather than subcapsular, 2) the cells are very bland and do not resemble the cells of the actual breast tumor, and 3) the cytokeratin stain was done on all the sections taken from the axillary dissection, and it was negative.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:10:01 08:58:05",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.028 sec (1/36)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/36",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/2.6",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "2.6",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2008:10:01 08:58:05",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2008:10:01 08:58:05",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "adc733231585fd41c604df20c54d51bf",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.7",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "2904987568",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781562,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "151",
+      "id": "72157607633235490",
+      "loaded": false,
+      "photo_id": "2904987568",
+      "pro_badge": "standard",
+      "text": "Extracapsular inclusion",
+      "token": null,
+      "w": "227",
+      "x": "124",
+      "y": "57"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "62",
+      "id": "72157607633242582",
+      "loaded": false,
+      "photo_id": "2904987568",
+      "pro_badge": "standard",
+      "text": "Intracapsular inclusion",
+      "token": null,
+      "w": "105",
+      "x": "279",
+      "y": "285"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "93",
+      "id": "72157607633253552",
+      "loaded": false,
+      "photo_id": "2904987568",
+      "pro_badge": "standard",
+      "text": "Subcapsular sinus",
+      "token": null,
+      "w": "75",
+      "x": "10",
+      "y": "242"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "113",
+      "id": "72157607639314911",
+      "loaded": false,
+      "photo_id": "2904987568",
+      "pro_badge": "standard",
+      "text": "Cortex of lymph node",
+      "token": null,
+      "w": "216",
+      "x": "0",
+      "y": "342"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "72df102913",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1222872525,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "cc7cb5a791",
+  "server": "3238",
+  "sizes": {
+    "Large": {
+      "height": 1024,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1448,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_7eb4e6254b_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/h/",
+      "width": 1448
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1448,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_72df102913_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/o/",
+      "width": 1448
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3238/2904987568_cc7cb5a791_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2904987568/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "mastectomy",
+    "lymphnode",
+    "nodal",
+    "nevus",
+    "nevocellular",
+    "inclusion",
+    "axillary"
+  ],
+  "taken": "2008-10-01 08:58:05",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Intracapsular nevocellular inclusions",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/2904987568/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 7172
+}

@@ -1,0 +1,479 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1293556618",
+  "description": "86-year-old woman with abnormal mammogram.\n\nInvasive micropapillary carcinoma of the breast is a rare subtype of invasive breast cancer, accounting for only 2% of all invasive tumors. Some investigations have shown it to have a higher incidence of node metastasis and a worse prognosis, as compared to invasive carcinomas of no special type.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2010:12:28 12:11:00",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.006 sec (1/164)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/164",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.3",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.3",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2010:12:28 12:11:00",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2010:12:28 12:11:00",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "efe786ddb3d2ba43a08529d3b6e4cb76",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Width",
+      "loaded": false,
+      "raw": "2048",
+      "tag": "RelatedImageWidth",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Height",
+      "loaded": false,
+      "raw": "1536",
+      "tag": "RelatedImageHeight",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 6,
+  "id": "5300124299",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781536,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "70",
+      "id": "72157625692368990",
+      "loaded": false,
+      "photo_id": "5300124299",
+      "pro_badge": "standard",
+      "text": "In situ (intraductal) component with comedonecrosis",
+      "token": null,
+      "w": "103",
+      "x": "13",
+      "y": "38"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "105",
+      "id": "72157625692372312",
+      "loaded": false,
+      "photo_id": "5300124299",
+      "pro_badge": "standard",
+      "text": "Invasive component",
+      "token": null,
+      "w": "273",
+      "x": "224",
+      "y": "135"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "22e2d8123c",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1293556618,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "0b39b5a76f",
+  "server": "5289",
+  "sizes": {
+    "Large": {
+      "height": 683,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 952,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_7cabf0b845_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/h/",
+      "width": 1428
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 333,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 427,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 533,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 952,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_22e2d8123c_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/o/",
+      "width": 1428
+    },
+    "Small": {
+      "height": 160,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 213,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 267,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/5289/5300124299_0b39b5a76f_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/5300124299/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "breast",
+    "carcinoma",
+    "breastcancer",
+    "invasivemicropapillarycarcinoma",
+    "corebiopsy",
+    "pathology",
+    "specimen",
+    "photomicrograph"
+  ],
+  "taken": "2010-12-28 12:11:00",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Invasive Micropapillary Carcinoma of the Breast",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/5300124299/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 6226
+}

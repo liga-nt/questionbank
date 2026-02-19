@@ -1,0 +1,689 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1631472385",
+  "description": "Upper back of a middle-aged man. Present for years.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "240",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "240",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "Apple",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "iPhone X",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Luminar 4",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2021:09:10 13:06:56",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.001 sec (1/1499)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/1499",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/1.8",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "1.8",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "20",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2021:09:10 13:06:56",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2021:09:10 13:06:56",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Brightness Value",
+      "loaded": false,
+      "raw": "9.490520175",
+      "tag": "BrightnessValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Spot",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "Off, Did not fire",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "4 mm",
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "4.0 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Subject Area",
+      "loaded": false,
+      "raw": "2525 1279 753 756",
+      "tag": "SubjectArea",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Original",
+      "loaded": false,
+      "raw": "070",
+      "tag": "SubSecTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sub Sec Time Digitized",
+      "loaded": false,
+      "raw": "070",
+      "tag": "SubSecTimeDigitized",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Sensing Method",
+      "loaded": false,
+      "raw": "One-chip color area",
+      "tag": "SensingMethod",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Mode",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "ExposureMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "White Balance",
+      "loaded": false,
+      "raw": "Auto",
+      "tag": "WhiteBalance",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length (35mm format)",
+      "loaded": false,
+      "raw": "28 mm",
+      "tag": "FocalLengthIn35mmFormat",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Info",
+      "loaded": false,
+      "raw": "4-6mm f/1.8-2.4",
+      "tag": "LensInfo",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Make",
+      "loaded": false,
+      "raw": "Apple",
+      "tag": "LensMake",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Lens Model",
+      "loaded": false,
+      "raw": "iPhone X back dual camera 4mm f/1.8",
+      "tag": "LensModel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Version ID",
+      "loaded": false,
+      "raw": "2.3.0.0",
+      "tag": "GPSVersionID",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Latitude Ref",
+      "loaded": false,
+      "raw": "North",
+      "tag": "GPSLatitudeRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "29 deg 34' 37.20\" N",
+      "label": "GPS Latitude",
+      "loaded": false,
+      "raw": "29 deg 34' 37.20\"",
+      "tag": "GPSLatitude",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Longitude Ref",
+      "loaded": false,
+      "raw": "West",
+      "tag": "GPSLongitudeRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "95 deg 46' 13.91\" W",
+      "label": "GPS Longitude",
+      "loaded": false,
+      "raw": "95 deg 46' 13.91\"",
+      "tag": "GPSLongitude",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Altitude Ref",
+      "loaded": false,
+      "raw": "Above Sea Level",
+      "tag": "GPSAltitudeRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Altitude",
+      "loaded": false,
+      "raw": "32.15352261 m",
+      "tag": "GPSAltitude",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Speed Ref",
+      "loaded": false,
+      "raw": "km/h",
+      "tag": "GPSSpeedRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Speed",
+      "loaded": false,
+      "raw": "0",
+      "tag": "GPSSpeed",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Img Direction Ref",
+      "loaded": false,
+      "raw": "True North",
+      "tag": "GPSImgDirectionRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Img Direction",
+      "loaded": false,
+      "raw": "333.007584",
+      "tag": "GPSImgDirection",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Dest Bearing Ref",
+      "loaded": false,
+      "raw": "True North",
+      "tag": "GPSDestBearingRef",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS Dest Bearing",
+      "loaded": false,
+      "raw": "333.007584",
+      "tag": "GPSDestBearing",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "GPS HPositioning Error",
+      "loaded": false,
+      "raw": "65 m",
+      "tag": "GPSHPositioningError",
+      "tagspace": "GPS",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Coded Character Set",
+      "loaded": false,
+      "raw": "UTF8",
+      "tag": "CodedCharacterSet",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Envelope Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "EnvelopeRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "2",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date Created",
+      "loaded": false,
+      "raw": "2021:09:10",
+      "tag": "DateCreated",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Time Created",
+      "loaded": false,
+      "raw": "13:06:56-08:00",
+      "tag": "TimeCreated",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Creation Date",
+      "loaded": false,
+      "raw": "2021:09:10",
+      "tag": "DigitalCreationDate",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Digital Creation Time",
+      "loaded": false,
+      "raw": "13:06:56-08:00",
+      "tag": "DigitalCreationTime",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "f7d7407da3d3ffdc515849f560b22a40",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP Core 5.4.0",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Creator Tool",
+      "loaded": false,
+      "raw": "Luminar 4",
+      "tag": "CreatorTool",
+      "tagspace": "XMP-xmp",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 66,
+  "geoperms": {
+    "iscontact": 0,
+    "isfamily": 0,
+    "isfriend": 0,
+    "ispublic": 1
+  },
+  "id": "51458460435",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781488,
+  "license": "11",
+  "loaded": true,
+  "location": {
+    "accuracy": "16",
+    "context": "0",
+    "country": "United States",
+    "county": "Fort Bend",
+    "latitude": "29.577000",
+    "locality": "Richmond",
+    "longitude": "-95.770531",
+    "neighbourhood": "",
+    "region": "Texas"
+  },
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "b5035f42df",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1631472385,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "800f8b4dd6",
+  "server": "65535",
+  "sizes": {
+    "Large": {
+      "height": 915,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1429,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_4afb482a06_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1817,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_bf1ac75dc8_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/k/",
+      "width": 2034
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 447,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 572,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 715,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1817,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_b5035f42df_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/o/",
+      "width": 2034
+    },
+    "Small": {
+      "height": 214,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 286,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 357,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 89,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/65535/51458460435_800f8b4dd6_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/51458460435/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "pathology",
+    "specimen",
+    "photomicrograph",
+    "verrucouscyst",
+    "hpv",
+    "humanpapillomavirus",
+    "skin",
+    "subcutis",
+    "dermatopathology"
+  ],
+  "taken": "2021-09-10 13:06:56",
+  "takengranularity": 0,
+  "takenunknown": "0",
+  "title": "Verrucous Cyst 1",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/51458460435/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 432
+}

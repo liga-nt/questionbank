@@ -1,0 +1,480 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1145896071",
+  "description": "Low-power photomicrograph. Hydropic villi on left; relatively normal villi on right. Hydropic change was not apparent grossly. Preoperatively, patient had identifiable gestational sac and &quot;deformed&quot; embryo by ultrasound. \n\nPloidy studies done at Genzyme showed the tissue to be triploid.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.006 sec (1/176)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/176",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.8",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.8",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "2",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Center-weighted average",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "11.7 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.0",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Contact",
+      "loaded": false,
+      "raw": "<picasastamp/>\n",
+      "tag": "Contact",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "134249052",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781584,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "50",
+      "id": "72057594115818004",
+      "loaded": false,
+      "photo_id": "134249052",
+      "pro_badge": "standard",
+      "text": "Big cistern in hydropic villus",
+      "token": null,
+      "w": "50",
+      "x": "55",
+      "y": "50"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "113",
+      "id": "72057594115818593",
+      "loaded": false,
+      "photo_id": "134249052",
+      "pro_badge": "standard",
+      "text": "Villi have scalloped margins with invaginations",
+      "token": null,
+      "w": "111",
+      "x": "132",
+      "y": "165"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "112",
+      "id": "72057594115819258",
+      "loaded": false,
+      "photo_id": "134249052",
+      "pro_badge": "standard",
+      "text": "Even non-hydropic villi have slight trophoblastic proliferation",
+      "token": null,
+      "w": "135",
+      "x": "307",
+      "y": "24"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "788f22b515",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1145896071,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "788f22b515",
+  "server": "56",
+  "sizes": {
+    "Large": {
+      "height": 750,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1150,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_f595faf130_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/h/",
+      "width": 1570
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 366,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 469,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 586,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1150,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/o/",
+      "width": 1570
+    },
+    "Small": {
+      "height": 176,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 234,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 293,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 73,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/56/134249052_788f22b515_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/134249052/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "hydatidiformmole",
+    "partial",
+    "trophoblastic",
+    "photomicrograph",
+    "pathology",
+    "triploid"
+  ],
+  "taken": "2006-04-24 09:27:51",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Partial Hydatidiform Mole",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/134249052/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 42866
+}

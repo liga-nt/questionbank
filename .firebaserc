@@ -1,12 +1,12 @@
 {
   "projects": {
-    "default": "clean-read"
+    "default": "questionbank-a6803"
   },
   "targets": {
-    "clean-read": {
+    "questionbank-a6803": {
       "hosting": {
         "prod": [
-          "clean-read"
+          "questionbank-a6803"
         ]
       }
     }

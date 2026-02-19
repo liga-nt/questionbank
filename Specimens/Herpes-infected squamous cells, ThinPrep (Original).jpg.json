@@ -1,0 +1,454 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 6,
+  "dateuploaded": "1181764186",
+  "description": "Cervical brush from 29-year-old woman. Pap stain, oil immersion, 1000X.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.125 sec (1/8)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/8",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.2",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.2",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "2",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "13.6 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "95e1941d7e4b07b76b818f8f51397395",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 2,
+  "id": "544401648",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781575,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "99",
+      "id": "72157600349994808",
+      "loaded": false,
+      "photo_id": "544401648",
+      "pro_badge": "standard",
+      "text": "Multiple molded nuclei",
+      "token": null,
+      "w": "97",
+      "x": "237",
+      "y": "122"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "52",
+      "id": "72157600349734057",
+      "loaded": false,
+      "photo_id": "544401648",
+      "pro_badge": "standard",
+      "text": "Nucleus with marginated chromatin, cleared center, and pale central intranuclear inclusion.",
+      "token": null,
+      "w": "61",
+      "x": "118",
+      "y": "265"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "acdcefef51",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1181764186,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "9726899099",
+  "server": "1028",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 444,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 568,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 710,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 755,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_acdcefef51_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/o/",
+      "width": 851
+    },
+    "Small": {
+      "height": 213,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 284,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 355,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 89,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/1028/544401648_9726899099_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/544401648/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "herpes",
+    "herpesvirus",
+    "herpessimplex",
+    "pap",
+    "papsmear",
+    "thinprep",
+    "liquidbased",
+    "cervix",
+    "cervical",
+    "specimen",
+    "photomicrograph",
+    "pathology",
+    "cytyc"
+  ],
+  "taken": "2007-06-13 14:49:46",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Herpes-infected squamous cells, ThinPrep",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/544401648/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 30204
+}

@@ -1,0 +1,437 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 11,
+  "dateuploaded": "1170975259",
+  "description": "LSIL doesn't get much better than this! 35-year-old woman with ASC-US Pap one month ago. This is follow-up. ThinPrep, 400X.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "E995v1.6",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:02:08 16:50:36",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.036 sec (1/28)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/28",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/4.4",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "4.4",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "200",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2007:02:08 16:50:36",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2007:02:08 16:50:36",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "0",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Spot",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "24.3 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "a14562ce782ff741c8dd10fe90d7c736",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.6",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 1,
+  "id": "384102992",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781578,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "f8eea859d6",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1170975259,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "f8eea859d6",
+  "server": "125",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 414,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 530,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/z/",
+      "width": 640
+    },
+    "Original": {
+      "height": 580,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/o/",
+      "width": 701
+    },
+    "Small": {
+      "height": 199,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 265,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 331,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 83,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/125/384102992_f8eea859d6_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/384102992/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "papillomavirus",
+    "hpv",
+    "pap",
+    "papanicolaou",
+    "lsil",
+    "squamous",
+    "sil",
+    "squamousintraepitheliallesion",
+    "koilocyte",
+    "koilocytosis",
+    "koilocytotic",
+    "cervix",
+    "pathology",
+    "specimen",
+    "photomicrograph"
+  ],
+  "taken": "2007-02-08 16:50:36",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Low-Grade SIL with HPV Effect",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/384102992/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 19353
+}

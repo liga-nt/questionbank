@@ -1,0 +1,339 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 1,
+  "dateuploaded": "1194187684",
+  "description": "From a bilateral nephrectomy specimen.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "454 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "454",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "454 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "454",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2007:11:04 08:36:33",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "120",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:2df57e10-8c49-11dc-99ab-887a679a72b9",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:2df57e0d-8c49-11dc-99ab-887a679a72b9",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "1857354802",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781573,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "91635e4cba",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1194187684,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "12527e7a23",
+  "server": "2173",
+  "sizes": {
+    "Large": {
+      "height": 1024,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/l/",
+      "width": 683
+    },
+    "Large 1600": {
+      "height": 1600,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_790ada1f95_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/h/",
+      "width": 1067
+    },
+    "Large 2048": {
+      "height": 2048,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_f0ecd817f7_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/k/",
+      "width": 1365
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/m/",
+      "width": 333
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/z/",
+      "width": 427
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/c/",
+      "width": 533
+    },
+    "Original": {
+      "height": 2724,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_91635e4cba_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/o/",
+      "width": 1816
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/s/",
+      "width": 160
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/n/",
+      "width": 213
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/w/",
+      "width": 267
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_12527e7a23_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/t/",
+      "width": 67
+    },
+    "X-Large 3K": {
+      "height": 2724,
+      "label": "X-Large 3K",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2173/1857354802_a1a357ce90_3k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/1857354802/sizes/3k/",
+      "width": 1816
+    }
+  },
+  "tags": [
+    "polycystic",
+    "kidney",
+    "adult",
+    "cyst",
+    "renal",
+    "gross",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2007-11-04 08:36:33",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Adult Polycystic Kidney",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/1857354802/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 10010
+}

@@ -1,0 +1,265 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 1,
+  "dateuploaded": "1323146004",
+  "description": "This excisional biopsy was was done for a palpable mass of the left breast. The lesion was considered highly suspicious for malignancy on mammography. Several years previously, the patient had invasive carcinoma of the right breast, with two positive right axillary nodes. At that time, she has an extended simple mastectomy on the right, followed by reconstruction of the right breast and a reduction mammoplasty on the left. She had normal mammograms through 2010, and the abnormality in the left breast suddenly appeared in her 2011 mammogram.\n\nOrientation was provided to the pathologist by the surgeon in the operating room. The margins are color-coded:\n\nRed-left (lateral)\nGreen-right (medial)\nYellow-superior\nBlue-inferior\nOrange-anterior\nBlack (not shown on this view)-posterior\n\nI took this photo immediately after inking the specimen. Then, I used a squirt bottle to cover the surface with acetone. This dries out the surface and reduces the amount of ink running that occurs when you cut into it. Keep in mind that acetone is volatile and flammable. Other fluids that can be used for the same purpose are Bouin fixative, glacial acetic acid, and white vinegar. Bouin fixative contains picric acid and is therefore a toxic and explosion hazard.\n\nOn section, the palpable lesion corresponded to a poorly demarcated 1.1-cm hard mass surrounded by normal-appearing tissue. \n\nAs it turned out, on microscopic examination, the mass was shown to be fat necrosis, perfectly benign. I guess we ended up wasting a lot of time marking the margins on a benign lesion, but unfortunately, it's not possible to tell if a mass is benign until you cut and process it for microscopic exam. Once you cut into it, it's not possible to accurately mark the margins.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "1",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0220",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "9b5262a48fdaf3e8196f00e9024d98d2",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Width",
+      "loaded": false,
+      "raw": "717",
+      "tag": "RelatedImageWidth",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Related Image Height",
+      "loaded": false,
+      "raw": "960",
+      "tag": "RelatedImageHeight",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 8,
+  "id": "6464023675",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781518,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "18dca59960",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1323146004,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "5473072e06",
+  "server": "7020",
+  "sizes": {
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 381,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 488,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 610,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 627,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_18dca59960_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/o/",
+      "width": 822
+    },
+    "Small": {
+      "height": 183,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 244,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 305,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 76,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/7020/6464023675_5473072e06_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/6464023675/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "breastcancer",
+    "lumpectomy",
+    "tylectomy",
+    "margin",
+    "inkedmargin",
+    "gross",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2011-12-05 22:33:24",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Inked Lumpectomy Specimen",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/6464023675/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 10339
+}

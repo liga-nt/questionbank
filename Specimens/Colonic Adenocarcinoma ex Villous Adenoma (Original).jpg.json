@@ -1,0 +1,365 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1209852677",
+  "description": "This is my first whole-mount scan on my new Epson Perfection V750 PRO flatbed scanner. I scanned it at 2400 spi and enhanced the contrast with the Levels command in Photoshop. The original histologic preparation is about 25 years old.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "2400 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "2400",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "2400 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "2400",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Adobe Photoshop 7.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:05:03 17:06:57",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0232",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Copyright Flag",
+      "loaded": false,
+      "raw": "False",
+      "tag": "CopyrightFlag",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Angle",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAngle",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Global Altitude",
+      "loaded": false,
+      "raw": "30",
+      "tag": "GlobalAltitude",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "00000000000000000000000000000000",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    },
+    {
+      "label": "XMPToolkit",
+      "loaded": false,
+      "raw": "XMP toolkit 2.8.2-33, framework 1.5",
+      "tag": "XMPToolkit",
+      "tagspace": "XMP-x",
+      "tagspaceid": 0
+    },
+    {
+      "label": "About",
+      "loaded": false,
+      "raw": "uuid:c8aa6ca7-1ac4-11dd-9055-cf2347efb203",
+      "tag": "About",
+      "tagspace": "XMP-rdf",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Document ID",
+      "loaded": false,
+      "raw": "adobe:docid:photoshop:c8aa6ca1-1ac4-11dd-9055-cf2347efb203",
+      "tag": "DocumentID",
+      "tagspace": "XMP-xmpMM",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 3,
+  "id": "2462832312",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781567,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "258",
+      "id": "72157604867843797",
+      "loaded": false,
+      "photo_id": "2462832312",
+      "pro_badge": "standard",
+      "text": "Villous adenoma grows into the lumen of the colon but does not invade the muscular wall.",
+      "token": null,
+      "w": "189",
+      "x": "32",
+      "y": "48"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "241",
+      "id": "72157604863042756",
+      "loaded": false,
+      "photo_id": "2462832312",
+      "pro_badge": "standard",
+      "text": "Mucinous adenocarcinoma, presumably arising from the villous adenoma, plunges through the muscularis propria with impunity.",
+      "token": null,
+      "w": "209",
+      "x": "257",
+      "y": "65"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "da443d10fe",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1209852677,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "7e4ded2d30",
+  "server": "2312",
+  "sizes": {
+    "Large": {
+      "height": 1024,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/l/",
+      "width": 959
+    },
+    "Large 1600": {
+      "height": 1600,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_de18ee2ace_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/h/",
+      "width": 1499
+    },
+    "Large 2048": {
+      "height": 2048,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_517df3211b_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/k/",
+      "width": 1918
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 500,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/m/",
+      "width": 468
+    },
+    "Medium 640": {
+      "height": 640,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/z/",
+      "width": 599
+    },
+    "Medium 800": {
+      "height": 800,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/c/",
+      "width": 749
+    },
+    "Original": {
+      "height": 2223,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_da443d10fe_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/o/",
+      "width": 2082
+    },
+    "Small": {
+      "height": 240,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/s/",
+      "width": 225
+    },
+    "Small 320": {
+      "height": 320,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/n/",
+      "width": 300
+    },
+    "Small 400": {
+      "height": 400,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/w/",
+      "width": 375
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 100,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/2312/2462832312_7e4ded2d30_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2462832312/sizes/t/",
+      "width": 94
+    }
+  },
+  "tags": [
+    "adenocarcinoma",
+    "colon",
+    "colonic",
+    "wholemount",
+    "villousadenoma",
+    "pathology",
+    "specimen"
+  ],
+  "taken": "2008-05-03 17:06:57",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Colonic Adenocarcinoma ex Villous Adenoma",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/2462832312/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 5537
+}

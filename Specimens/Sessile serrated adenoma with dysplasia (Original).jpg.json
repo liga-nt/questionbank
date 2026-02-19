@@ -1,0 +1,272 @@
+{
+  "canaddmeta": true,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1512740326",
+  "description": "Right colon, in a patient who also has signet ring adenocarcinoma of the rectum.",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "None",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "72",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Horizontal (normal)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Centered",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0221",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "sRGB",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Capture Type",
+      "loaded": false,
+      "raw": "Standard",
+      "tag": "SceneCaptureType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "IPTCDigest",
+      "loaded": false,
+      "raw": "d41d8cd98f00b204e9800998ecf8427e",
+      "tag": "IPTCDigest",
+      "tagspace": "Photoshop",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 5,
+  "id": "38197854274",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781498,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [],
+  "originalformat": "jpg",
+  "originalsecret": "1ca3f4dc4b",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1512740326,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "0f4e67d1bf",
+  "server": "4565",
+  "sizes": {
+    "Large": {
+      "height": 687,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1073,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_7c71fcc88f_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/h/",
+      "width": 1600
+    },
+    "Large 2048": {
+      "height": 1374,
+      "label": "Large 2048",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_6ccb6c6437_k.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/k/",
+      "width": 2048
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 335,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 429,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 537,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1374,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_1ca3f4dc4b_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/o/",
+      "width": 2048
+    },
+    "Small": {
+      "height": 161,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 215,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 268,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 67,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/4565/38197854274_0f4e67d1bf_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/38197854274/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [],
+  "taken": "2017-12-06 09:37:41",
+  "takengranularity": 0,
+  "takenunknown": "1",
+  "title": "Sessile serrated adenoma with dysplasia",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/38197854274/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 735
+}

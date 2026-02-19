@@ -1,0 +1,486 @@
+{
+  "canaddmeta": false,
+  "canblog": 0,
+  "cancomment": true,
+  "candownload": 1,
+  "canprint": 0,
+  "canshare": 1,
+  "comments": 0,
+  "dateuploaded": "1224606179",
+  "description": "Incidental finding on a tubal ligation specimen",
+  "editability": {
+    "canaddmeta": 0,
+    "cancomment": 0
+  },
+  "exif": [
+    {
+      "label": "JFIFVersion",
+      "loaded": false,
+      "raw": "1.02",
+      "tag": "JFIFVersion",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "X-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "XResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "96 dpi",
+      "label": "Y-Resolution",
+      "loaded": false,
+      "raw": "96",
+      "tag": "YResolution",
+      "tagspace": "JFIF",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compression",
+      "loaded": false,
+      "raw": "JPEG (old-style)",
+      "tag": "Compression",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Make",
+      "loaded": false,
+      "raw": "NIKON",
+      "tag": "Make",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Model",
+      "loaded": false,
+      "raw": "E995",
+      "tag": "Model",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Orientation",
+      "loaded": false,
+      "raw": "Unknown (0)",
+      "tag": "Orientation",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Resolution Unit",
+      "loaded": false,
+      "raw": "inches",
+      "tag": "ResolutionUnit",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Software",
+      "loaded": false,
+      "raw": "Picasa 3.0",
+      "tag": "Software",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Modified)",
+      "loaded": false,
+      "raw": "2008:10:21 10:22:19",
+      "tag": "ModifyDate",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "label": "YCbCr Positioning",
+      "loaded": false,
+      "raw": "Co-sited",
+      "tag": "YCbCrPositioning",
+      "tagspace": "IFD0",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "0.006 sec (1/162)",
+      "label": "Exposure",
+      "loaded": false,
+      "raw": "1/162",
+      "tag": "ExposureTime",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "f/3.7",
+      "label": "Aperture",
+      "loaded": false,
+      "raw": "3.7",
+      "tag": "FNumber",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exposure Program",
+      "loaded": false,
+      "raw": "Program AE",
+      "tag": "ExposureProgram",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "ISO Speed",
+      "loaded": false,
+      "raw": "100",
+      "tag": "ISO",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Exif Version",
+      "loaded": false,
+      "raw": "0210",
+      "tag": "ExifVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Original)",
+      "loaded": false,
+      "raw": "2008:10:21 10:22:19",
+      "tag": "DateTimeOriginal",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Date and Time (Digitized)",
+      "loaded": false,
+      "raw": "2008:10:21 10:22:19",
+      "tag": "CreateDate",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Components Configuration",
+      "loaded": false,
+      "raw": "Y, Cb, Cr, -",
+      "tag": "ComponentsConfiguration",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Compressed Bits Per Pixel",
+      "loaded": false,
+      "raw": "4",
+      "tag": "CompressedBitsPerPixel",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "clean": "+0.7 EV",
+      "label": "Exposure Bias",
+      "loaded": false,
+      "raw": "+0.7",
+      "tag": "ExposureCompensation",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Max Aperture Value",
+      "loaded": false,
+      "raw": "1.0",
+      "tag": "MaxApertureValue",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Metering Mode",
+      "loaded": false,
+      "raw": "Multi-segment",
+      "tag": "MeteringMode",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Light Source",
+      "loaded": false,
+      "raw": "Unknown",
+      "tag": "LightSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flash",
+      "loaded": false,
+      "raw": "No Flash",
+      "tag": "Flash",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Focal Length",
+      "loaded": false,
+      "raw": "8.2 mm",
+      "tag": "FocalLength",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Flashpix Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "FlashpixVersion",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Color Space",
+      "loaded": false,
+      "raw": "Uncalibrated",
+      "tag": "ColorSpace",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "File Source",
+      "loaded": false,
+      "raw": "Digital Camera",
+      "tag": "FileSource",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Scene Type",
+      "loaded": false,
+      "raw": "Directly photographed",
+      "tag": "SceneType",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Image Unique ID",
+      "loaded": false,
+      "raw": "e981e4b147d24ede21ea68d5b28c7ca4",
+      "tag": "ImageUniqueID",
+      "tagspace": "ExifIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Index",
+      "loaded": false,
+      "raw": "R98 - DCF basic file (sRGB)",
+      "tag": "InteropIndex",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Interop Version",
+      "loaded": false,
+      "raw": "0100",
+      "tag": "InteropVersion",
+      "tagspace": "InteropIFD",
+      "tagspaceid": 0
+    },
+    {
+      "label": "By-line",
+      "loaded": false,
+      "raw": "Picasa 2.7",
+      "tag": "By-line",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    },
+    {
+      "label": "Application Record Version",
+      "loaded": false,
+      "raw": "4",
+      "tag": "ApplicationRecordVersion",
+      "tagspace": "IPTC",
+      "tagspaceid": 0
+    }
+  ],
+  "farm": 4,
+  "id": "2962037340",
+  "isfamily": false,
+  "isfavorite": false,
+  "isfriend": false,
+  "isprimary": "0",
+  "ispublic": true,
+  "lastupdate": 1750781562,
+  "license": "11",
+  "loaded": true,
+  "media": "photo",
+  "notes": [
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "218",
+      "id": "72157608245851469",
+      "loaded": false,
+      "photo_id": "2962037340",
+      "pro_badge": "standard",
+      "text": "Native mucosa",
+      "token": null,
+      "w": "132",
+      "x": "83",
+      "y": "118"
+    },
+    {
+      "author": "78147607@N00",
+      "authorisdeleted": 0,
+      "authorispro": 1,
+      "authorname": "euthman",
+      "authorrealname": "Ed Uthman",
+      "h": "226",
+      "id": "72157608235887732",
+      "loaded": false,
+      "photo_id": "2962037340",
+      "pro_badge": "standard",
+      "text": "Adenomatoid tumor",
+      "token": null,
+      "w": "156",
+      "x": "221",
+      "y": "109"
+    }
+  ],
+  "originalformat": "jpg",
+  "originalsecret": "f88f9f1867",
+  "owner": "euthman",
+  "people": {
+    "haspeople": 0
+  },
+  "posted": 1224606179,
+  "rotation": 0,
+  "safety_level": "0",
+  "secret": "aa48d18686",
+  "server": "3270",
+  "sizes": {
+    "Large": {
+      "height": 915,
+      "label": "Large",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_b.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/l/",
+      "width": 1024
+    },
+    "Large 1600": {
+      "height": 1272,
+      "label": "Large 1600",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_e82b708582_h.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/h/",
+      "width": 1424
+    },
+    "Large Square": {
+      "height": 150,
+      "label": "Large Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_q.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/q/",
+      "width": 150
+    },
+    "Medium": {
+      "height": 447,
+      "label": "Medium",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/m/",
+      "width": 500
+    },
+    "Medium 640": {
+      "height": 572,
+      "label": "Medium 640",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_z.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/z/",
+      "width": 640
+    },
+    "Medium 800": {
+      "height": 715,
+      "label": "Medium 800",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_c.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/c/",
+      "width": 800
+    },
+    "Original": {
+      "height": 1272,
+      "label": "Original",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_f88f9f1867_o.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/o/",
+      "width": 1424
+    },
+    "Small": {
+      "height": 214,
+      "label": "Small",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_m.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/s/",
+      "width": 240
+    },
+    "Small 320": {
+      "height": 286,
+      "label": "Small 320",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_n.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/n/",
+      "width": 320
+    },
+    "Small 400": {
+      "height": 357,
+      "label": "Small 400",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_w.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/w/",
+      "width": 400
+    },
+    "Square": {
+      "height": 75,
+      "label": "Square",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_s.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/sq/",
+      "width": 75
+    },
+    "Thumbnail": {
+      "height": 89,
+      "label": "Thumbnail",
+      "media": "photo",
+      "source": "https://live.staticflickr.com/3270/2962037340_aa48d18686_t.jpg",
+      "url": "https://www.flickr.com/photos/euthman/2962037340/sizes/t/",
+      "width": 100
+    }
+  },
+  "tags": [
+    "oviduct",
+    "fallopiantube",
+    "adenomatoidtumor",
+    "neoplasm",
+    "benign"
+  ],
+  "taken": "2008-10-21 10:22:19",
+  "takengranularity": 0,
+  "takenunknown": 0,
+  "title": "Adenomatoid Tumor of Fallopian Tube",
+  "urls": {
+    "url": [
+      {
+        "text": "https://www.flickr.com/photos/euthman/2962037340/",
+        "type": "photopage"
+      }
+    ]
+  },
+  "views": 5240
+}

@@ -1,8 +1,12 @@
-import { initializeApp } from 'firebase/app';
+import { initializeApp, getApps, getApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
+import { getFirestore } from 'firebase/firestore';
+import { getFunctions } from 'firebase/functions';
 import { browser } from '$app/environment';
 
 let auth;
+let db;
+let functions;
 
 const getConfig = () => ({
     apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -19,9 +23,11 @@ export const initializeFirebase = () => {
         return null;
     }
 
-    const app = initializeApp(getConfig());
+    const app = getApps().length === 0 ? initializeApp(getConfig()) : getApp();
     auth = getAuth(app);
+    db = getFirestore(app);
+    functions = getFunctions(app, 'us-central1');
     return app;
 };
 
-export { auth };
+export { auth, db, functions };
